@@ -1,4 +1,5 @@
 streamlit>=1.40,<2
 faster-whisper>=1.1,<2
-av>=12
+# Released faster-whisper versions still pass metadata_errors to av.open.
+av>=12,<19
 numpy>=1.24,<3
